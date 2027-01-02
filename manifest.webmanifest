@@ -1,0 +1,14 @@
+{
+  "name": "HoB Defi",
+  "short_name": "HoB Defi",
+  "lang": "vi",
+  "start_url": "/",
+  "display": "browser",
+  "icons": [
+    {
+      "src": "/coinone.png",
+      "sizes": "128x128",
+      "type": "image/png"
+    }
+  ]
+}
